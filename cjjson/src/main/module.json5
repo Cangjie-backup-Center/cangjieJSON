@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "cjjson",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}
